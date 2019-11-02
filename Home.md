@@ -2,7 +2,7 @@ Welcome to the AutoSave wiki!
 
 Available keyboard shortcuts:
 
-Version 1.2 (IN PROGRESS...)
+Version 1.2
 CTRL + C.
 CTRL + S.
 CTRL + A.
