@@ -19,6 +19,6 @@ F10.
 F11.
 F12.
 
-Version 1.1 / 1.0: 
+Version 1.0 / 1.1: 
 CTRL + G.
 CTRL + S.
