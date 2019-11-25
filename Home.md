@@ -2,8 +2,8 @@ Welcome to the AutoSave wiki!
 
 Available keyboard shortcuts:
 
-Version 1.2
-CTRL + C.
+Version 1.2: 
+CTRL + G.
 CTRL + S.
 CTRL + A.
 F1.
@@ -19,6 +19,6 @@ F10.
 F11.
 F12.
 
-Version 1.1 / 1.0
-CTRL + C.
+Version 1.1 / 1.0: 
+CTRL + G.
 CTRL + S.
